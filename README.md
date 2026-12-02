@@ -20,16 +20,14 @@ server. When a bad deploy degrades a service:
 | Alert to a fix ready for approval | 17 s |
 | Drills where the right commit was named | 5 of 5 |
 | Approval by someone not authorized | Refused and logged; nothing changed |
-| Hosted AI APIs used | None |
+| Where the model runs | On the project's own laptop and server; no cloud AI API is called |
 
 ## Where to go
 
-- [Introduction](docs/index.md): the summary, architecture, decisions and limits.
-- [From Alert to a Fix Ready for Approval in 17 Seconds](docs/ai-sre/01-alert-to-fix-ready-for-approval.md):
-  the first technical piece.
-- The technical pieces are under [`docs/`](docs/), in four groups: AI-SRE and AI engineering, SRE and
-  reliability, platform and infrastructure, and engineering judgment. More are added as they are
-  written.
+- [Executive Summary](src/executive-summary.md): the case study on 16 slides
+  ([PDF](src/assets/docs/ai-sre-executive-summary.pdf)).
+- The full write-up (introduction and ten chapters) is in draft and will be published later.
+- To build the site locally: `mdbook serve`.
 
 ## Licence
 

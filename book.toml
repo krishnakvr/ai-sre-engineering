@@ -1,0 +1,13 @@
+[book]
+title = "AI-SRE Engineering"
+description = "Independent engineering and research into AI-assisted Site Reliability Engineering"
+language = "en"
+src = "src"
+
+[output.html]
+site-url = "/ai-sre-engineering/"
+git-repository-url = "https://github.com/krishnakvr/ai-sre-engineering"
+default-theme = "light"
+preferred-dark-theme = "navy"
+additional-js = ["mermaid-init.js", "collapse.js", "review.js"]
+additional-css = ["custom.css"]
